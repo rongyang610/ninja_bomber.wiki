@@ -23,7 +23,11 @@ This game will have a screen for playing the game. The instructions will be on t
 
 ![Imgur Image](https://imgur.com/Qk7VF68.jpg)
 
-###Architecture and Technologies
+### Architecture and Technologies
+* JavaScript
+* HTML
+* CSS
+* Canvas
 
-###Implementation Timeline
+### Implementation Timeline
 **Day1:**
