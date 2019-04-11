@@ -21,7 +21,7 @@ Ninja Bomber was inspired from the idea of Bomberman and Naruto put together. Th
 
 This game will have a screen for playing the game. The instructions will be on the left side including controls. Github, LinkedIn, and personally website will be placed on the bottom side of the screen. Game controls will include player 1 and player 2.
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/lBUHkyu"><a href="//imgur.com/lBUHkyu"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Imgur Image](https://imgur.com/Qk7VF68.jpg)
 
 ###Architecture and Technologies
 
