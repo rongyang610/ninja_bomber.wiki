@@ -31,3 +31,19 @@ This game will have a screen for playing the game. The instructions will be on t
 
 ### Implementation Timeline
 **Day1:**
+* Learn how to use canvas
+
+**Day2:**
+* Finish Map
+* Have players mapped
+* Have controls workin for players
+
+**Day3:**
+* Get bombing to work
+* Animate the bombs
+* Lives
+* Instructions
+
+**Bonus:**
+* Animate the players
+* Have a Start Page
